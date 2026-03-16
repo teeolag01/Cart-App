@@ -1,0 +1,284 @@
+<html>
+<head>
+<tiltle>Add to Cat</title>
+  
+<Style>
+    body{
+        font-family:'poppins',sans-serf;
+        Background: linear-gradient(135deg, #a66bff, #6dd5fa, #ffff);
+        Margin: 0;
+        padding:0;
+    }
+    h1{
+            text-align: center;
+            color: white;
+            padding: 20px;
+            margin:0;
+            font-size: 40px;
+            text-shadow: 0 3px 8px rgba(0,0,0,0.25);
+    }
+
+/*PRODUCT GRID*/
+.products{
+    display: flex;
+    gap: 25px;
+    padding: 40px;
+}
+.product{
+    background:white;
+    border-radius:18px;
+    padding:20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: transform .2s;
+}
+
+.product{
+    
+    transform:translateY(-10px);
+}
+
+.product{
+width:100%;
+border-radius:15px;
+}
+.product h3{
+margin:10px;
+font-size:22px;
+}
+
+.product.price{
+font-size: 18px;
+color:#a66bff;
+margin-bottom:12px;
+font-weight: bold;
+}
+.product button{
+background: #a66bff;
+color:white;
+border: none;
+padding:10px 18px;
+border-radius: 12px;
+cursor: pointer;
+transition:.3s;
+}
+
+.product button:hover{
+ background: #5d32cc;
+}
+
+/*CART PANEL*/
+.cart{
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin:30px auto;
+    width:90%;
+    max width:600px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+
+}
+
+
+. cart-item{
+    display: flex;
+    justify-content: space-between;
+    Margin: 12px 0;
+    border-bottom:1px solid #eee;
+}
+.cart-item buttom{
+background: #ff4f66;
+border:none;
+color: white;
+padding:6px 12px;
+font-size:14px;
+border-radius:10px;
+cursor:ponter;
+}
+.cart-item button:hover{
+ Background: #cc3a4d;
+}
+#total{
+    font-size: 22px;
+    text-align: center;
+    padding:15px 0;
+    font-weight: bold;
+    color: #7a47ff;
+
+}
+
+#buyBtn{
+width:100%;
+padding:14px;
+font-size: 18px;
+background: #10ca50;
+color:white;
+border: none;
+border-radius: 14px;
+cursor:pointer;
+transition:3s;
+}
+#buybtn:hover{
+background: #0ea542;
+transform:scale(1.5);
+
+}
+
+navbar
+{
+position: sticky;
+top: 0;
+background:#ffffff;
+border-bottom: 1px solid #e5e7eb;
+z-index: 1000;
+
+}
+.nav-container {max-width: 1200px;
+margin: auto;
+padding: 1rem 1.5rem;
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+}
+.logo{
+font-size: 1.4rem;
+font-weight: 600;
+color: #111827;
+text-decoration: none;
+}
+.nav-menu ul{
+list-style: none;
+display: flex;
+align-items: center;
+gap: 2rem;
+}
+.nav-menu a{
+text-decoration: none;
+color: #374151;
+font-weight: 500;
+transition: color 0.2s ease;
+
+}
+.nav-menu a :hover{
+color: #2563eb;
+}
+.btn{
+padding: 0.5rem 1rem;
+background:#2563eb;
+color: #ffffff !important;
+border-radius: 4px;
+
+}
+.#nav-toggle {
+display: none;
+}
+
+.nav-toggle-label{
+display: none;
+cursor: pointer;
+}
+.nav-toggle-label span,
+.nav-toggle-label span::before
+.nav-toggle-label span::after{
+    content: "";
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: #111827;
+    position: relative;
+}
+.nav-toggle-label span::before{
+position: absolute;
+top: 7px;
+}
+.nav-toggle-label span::after{
+position: absolute;
+top: 7px;
+}
+@media(max-width:768px) {
+.nav-toggle-label{
+    display: block;
+}
+.nav-menu{
+position: absolute;
+top: 100%;
+left: 0;
+width: 100%;
+background: #ffffff;
+border-bottom: 1px solid; #e5e7eb
+display:none;
+}
+
+
+</Style>
+
+
+</head>
+<body> 
+
+    <nav class="nav-menu">
+                <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">contact</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#" class="btn">Get started</a></li>
+
+</ul>
+</nav>
+<br>
+
+
+
+<h1>Beautiful Online store</h1>
+
+    <!--PRODUCT LIST-->
+    <div class="products">
+        <div class="product">
+            <img src="Image02.jpg" alt="wireless headphone" width="250px"height="250px">
+            <h3>wireless headphone</h3>
+                <p class="price">$59</p>
+                <button>Add to cart</button>
+
+</div>
+  
+<div class="product">
+            <img src="image01.jpg" alt="Smart watch" width="250px"height="250px">
+            <h3>smart watch</h3>
+                <p class="price">$120</p>
+                <button>Add to cart</button>
+
+
+</div>
+
+        <div class="product">
+            <img src="Image03.jpg" alt="sneakers" width="250px"height="250px">
+            <h3>Sneakers</h3>
+                <p class="price">$75</p>
+                <button>Add to cart</button>
+
+
+</div>
+
+        <div class="product">
+            <img src="image04.jpg" alt="Back Pack" width="250px"height="250px">
+            <h3>Back Pack</h3>
+                <p class="price">$40</p>
+                <button>Add to cart</button>
+
+
+</div>
+</div>
+
+<!--CART-->
+<div class="cart">
+<h2>Your Cart</h2>
+<div id="Cartitems"></div>
+<div id="total">Total:$0</div>
+<button id="buyBtn">Buy Now</button>
+</div>
+
+</body>
+</html>
